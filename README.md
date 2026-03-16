@@ -46,9 +46,9 @@ This is a static Vite app, so it can be deployed directly to Cloudflare Pages.
 
 Cloudflare Pages will serve the built site and inject `GEMINI_API_KEY` at build time.
 
-## AI Studio Notes
+## Notes
 
-- The UI prompts you to select a paid API key when running inside AI Studio.
+- The UI prompts you to select a paid API key for Gemini but will generate icon images with free API key
 - Video generation requires a paid GCP project with Veo access.
 
 ## Scripts
